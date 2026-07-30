@@ -29,3 +29,5 @@ O objetivo é criar uma estrutura semelhante a uma arquitetura real de dados uti
 * AWS IAM
 * Amazon CloudWatch
 
+---
+Curso disponível na [hotmart](https://hotmart.com/pt-BR/club/henriquebranco/products/7485913?tab=about)
